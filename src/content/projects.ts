@@ -191,7 +191,7 @@ const projects: ProjectsData = [
       en: "This is a portfolio website built to showcase a large collection of paintings efficiently. It uses responsive images, lazy loading, and optimized asset handling to ensure smooth browsing and fast load…",
       pl: "To jest portfolio online, które sprawnie prezentuje bogatą kolekcję obrazów, zaprojektowane tak, żeby duże, wysokiej jakości zdjęcia wczytywały się szybko i płynnie.",
     },
-    repository: null,
+    repository: "https://github.com/kguzek/grzegorzkwiecien.pl",
     url: "https://malarstwo.grzegorzkwiecien.pl",
     downloadUrl: null,
     mainImage: {
