@@ -12,8 +12,8 @@ importers:
         specifier: ^1.0.6
         version: 1.0.6(react@19.3.1)(tailwindcss@4.3.3)
       '@react-router/node':
-        specifier: ^8.3.0
-        version: 8.3.0(react-router@8.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3)
+        specifier: ^8.5.5
+        version: 8.5.5(react-router@8.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -643,8 +643,21 @@ packages:
       typescript:
         optional: true
 
+  '@react-router/node@8.5.5':
+    resolution: {integrity: sha512-+ZEEl6OHtw8Wj2OieiKt/dnVockL3fyJMSQAkwk9Httbbnl/mzK1BgLXd/K4dPggq2c6B0gVcHF7zZrkrWJEXw==}
+    engines: {node: '>=22.22.0'}
+    peerDependencies:
+      react-router: 8.5.5
+      typescript: ^5.1.0 || ^6.0.0 || ^7.0.0
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   '@remix-run/node-fetch-server@0.13.3':
     resolution: {integrity: sha512-UfjOXed/DQteaM5VyTfqTeGpHwyL2J5aoRGY6cydip4tt1ehNNeSwuXCC7AEGE0RWBs/7bgKxYkL/B/+UDe4AA==}
+
+  '@remix-run/node-fetch-server@1.2.0':
+    resolution: {integrity: sha512-+TCBMOsMqRc01Tsaw2IRNvPJ2OXEOUJlYbmHm7quy1PBIL+XwfQkmU2D7Oxo2BKA8RQ6Ca3G7Jr2pz1Xe8zo4A==}
 
   '@remix-run/route-pattern@0.22.1':
     resolution: {integrity: sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w==}
@@ -2610,7 +2623,16 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
+  '@react-router/node@8.5.5(react-router@8.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3)':
+    dependencies:
+      '@remix-run/node-fetch-server': 1.2.0
+      react-router: 8.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    optionalDependencies:
+      typescript: 5.9.3
+
   '@remix-run/node-fetch-server@0.13.3': {}
+
+  '@remix-run/node-fetch-server@1.2.0': {}
 
   '@remix-run/route-pattern@0.22.1': {}
 
