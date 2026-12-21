@@ -52,7 +52,7 @@
     "husky": "^9.1.7",
     "knip": "^6.56.2",
     "lint-staged": "^16.4.0",
-    "postcss": "^8.5.30",
+    "postcss": "^8.5.35",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
